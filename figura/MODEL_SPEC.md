@@ -1,33 +1,27 @@
-# Ink Warden Figura model
+# Ink Warden — model and UV reference
 
-## Reference source
+## Source image
 
-Use the user's original four-view character turnaround as the source of truth. Preserve the black ink head with its asymmetrical cream face marking, flat cream cap and dark mark, open cream coat and chest badge, dark undershirt, cream upper sleeves, black lower arms, cream gloves, black trousers, cream-trimmed boots, and large black back-coat ink spill.
+Use the uploaded `Ink-Toon Scientist Skin Showcase.webp` as the authoritative appearance. It contains the exact front, left, back, right and head close-up details.
 
-## Separate Minecraft and Figura textures
+## What is sampled
 
-- `../skin/Ink-Warden.png`: Java 64x64 skin for the vanilla player model. This is necessarily simplified by the skin's small UV faces.
-- `Ink-Warden-Figura-128.png`: 128x128 Figura-only texture sampled from the high-resolution reference views.
-- `model.bbmodel`: uses the 128x128 texture and scaled UV coordinates; the texture is embedded inside the model as well as stored separately for editing.
+- Head front: close-up panel, including the asymmetrical cream mask, dark hair and pale eye marks.
+- Head side/back: labelled side and back turnaround views.
+- Cap: cream flat cap with the dark emblem from the head close-up.
+- Torso front: open cream coat, black center shirt and chest ID badge.
+- Torso back: cream coat with its bold black ink drip spill.
+- Arms: cream upper sleeves, black wrist/forearm blocks and cream glove sections from front/back/side views.
+- Legs/boots: charcoal trousers and cream-trimmed black boots from the orthographic views.
 
-## Model geometry
+## Files
 
-The Blockbench Generic Model contains 23 cubes in six main groups:
-- `Head`, `Body`, `RightArm`, `LeftArm`, `RightLeg`, `LeftLeg`.
-- Head is widened and kept slightly shorter/taller in proportion like the reference.
-- Cream flat cap and black side hair locks.
-- Long flared front coat tails, raised lapels and a wide back hem.
-- Back coat is cream with a bold black drip motif.
-- Oversized cream gloves and chunky boots.
-
-## Install
-
-Copy the contents of this `figura/` folder into `avatars/Ink-Warden/`:
-- `avatar.json`
-- `model/model.bbmodel`
-- `script/script.lua`
-- `model/Ink-Warden-Figura-128.png`
+- `skin/Ink-Warden.png`: standard 64x64 Java skin, classic arms.
+- `figura/model/Ink-Warden-Figura-128.png`: 128x128 texture for Figura, sampled directly from the source render.
+- `figura/model/model.bbmodel`: 23-cube Blockbench model using the 128x128 texture.
+- `figura/script/script.lua`: player part attachments and vanilla player visibility control.
+- `figura/avatar.json`: metadata.
 
 ## Validation status
 
-The model JSON parses, all 23 cubes have valid UV arrays within the 128x128 texture, and the texture is embedded in the model. It has **not** been opened in Blockbench or tested in Minecraft with Figura yet. Check pivots, UV orientation and parent attachments before considering the avatar finished.
+The skin and Figura texture dimensions are 64x64 and 128x128 respectively. The Blockbench JSON parses, the 23 cubes and six main body groups exist, the UV coordinates are within the 128x128 atlas, and the embedded texture matches the separate Figura PNG. The avatar still needs visual review in Blockbench and an in-game Figura test.
