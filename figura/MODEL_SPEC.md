@@ -1,44 +1,21 @@
-# Ink Warden Figura model specification
+# Ink Warden Figura model
 
-This is the model target for the Figura build. The avatar is **not install-ready** until a Blockbench model and in-game test are added.
+## Current build
 
-## Root and naming
+The repository now includes a first-pass Blockbench Generic Model at `model.bbmodel`, a 64x64 texture embedded inside that model, Figura metadata, and a starter script.
 
-Use a Blockbench Figura-compatible model with a 64x64 texture and a root group named `InkWarden`. Keep Minecraft proportions and cube geometry.
+The model contains 12 cubes in six main groups: `Head`, `Body`, `RightArm`, `LeftArm`, `RightLeg`, and `LeftLeg`. It is designed around the uploaded Ink Warden reference and the same cream / charcoal / black palette as the Minecraft skin.
 
-Suggested hierarchy:
+**Not yet verified in Blockbench or in-game.** Open `model.bbmodel` in Blockbench and confirm the format, UVs, pivots, and proportions before treating the avatar as finished.
 
-- `InkWarden`
-  - `Body`
-    - `Coat_Front`
-    - `Coat_Back`
-    - `Badge`
-    - `Ink_Drips`
-  - `Head`
-    - `Eyes_Open`
-    - `Eyes_Closed`
-    - `Mouth`
-    - `Cap`
-  - `Arm_R`
-    - `Glove_R`
-  - `Arm_L`
-    - `Glove_L`
-  - `Leg_R`
-    - `Boot_R`
-  - `Leg_L`
-    - `Boot_L`
-  - `Clipboard`
+## Character details
 
-The script currently animates `Body`, `Arm_R`, and `Arm_L`, and swaps `Eyes_Open` / `Eyes_Closed` for blinking. The optional `Clipboard` group starts hidden.
-
-## Appearance
-
-Match the supplied character reference:
-- Ink-black head and dark sleeves.
-- Warm cream cartoon face, gloves, small laboratory cap, and long lab coat.
+- Ink-black head with warm-cream cartoon face.
+- Small cream laboratory cap.
+- Cream lab coat over a dark uniform.
 - Small muted-gold ID badge.
-- Heavy dark trousers and boots with cream trim.
-- Distinct ink spill / drip design on the back of the coat.
+- Ink spill / drip motif down the back of the coat.
+- Dark sleeves, cream gloves, dark trousers, and boots with cream trim.
 
 Palette:
 - `#141114` ink black
@@ -48,11 +25,19 @@ Palette:
 - `#BEB19E` muted shadow
 - `#997B4E` badge accent
 
-## Build and test notes
+## Folder layout
 
-1. Create the model in Blockbench with pivots at the neck, shoulders, and hips.
-2. Use the repository skin texture as a palette/reference, but give the Figura model its own UV layout if needed.
-3. Export using the Figura-compatible Blockbench workflow.
-4. Put the exported model and texture in the avatar's `model` folder.
-5. Keep `avatar.json` and `script.lua` in the avatar folder.
-6. Test first-person visibility, held items, head tracking, crouching, walking, and sleeping in-game before calling it finished.
+When installing, copy the contents of this `figura` folder into a folder named `Ink Warden` inside Figura's `avatars` directory. The avatar folder should contain:
+- `avatar.json`
+- `script.lua`
+- `model.bbmodel`
+
+The skin PNG is also kept separately in `../skin/Ink-Warden.png` in this repository. The Blockbench model embeds the same texture internally.
+
+## Next Figura steps
+
+1. Open `model.bbmodel` in Blockbench and confirm it loads as a Generic Model.
+2. Check the front, side, back, and first-person model rendering.
+3. Fix any UV orientation or pivot issues found in the viewer.
+4. Test the avatar in Minecraft with Figura.
+5. Add head tracking refinements, blinking / expression layers, rubber-hose idle movement, ink-drip cosmetics, and an optional clipboard once the base model is confirmed.
