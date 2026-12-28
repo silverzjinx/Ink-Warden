@@ -1,18 +1,28 @@
-# Ink Warden
+# Ink Warden — source-image recreation
 
-Reference source: the user's original four-view cream-and-black ink scientist concept sheet.
+This build is sampled directly from the user's uploaded reference image:
+`Ink-Toon Scientist Skin Showcase.webp`.
 
-## Minecraft skin
-- `skin/Ink-Warden.png` — standard Java 64x64 PNG. This is the simplified in-game skin.
+## Downloads in this repository
 
-## Figura avatar
-Copy the contents of `figura/` into `avatars/Ink-Warden/`:
+- `skin/Ink-Warden.png`: standard Java 64x64 skin, classic 4-pixel arms.
+- `figura/model/Ink-Warden-Figura-128.png`: 128x128 high-resolution Figura texture sampled from the same source image.
+- `figura/model/model.bbmodel`: Blockbench Generic Model with the 128x128 Figura texture embedded.
+- `figura/script/script.lua`: Figura avatar script.
+- `figura/avatar.json`: avatar metadata.
+
+## Sampling method
+
+The image's actual labelled front, left, back and right character views provide the body/limb UV faces. The separate close-up head panel provides the head-front markings. The back texture preserves the large black ink spill on the cream coat. Pixel sampling is nearest-neighbour from the reference render rather than a newly invented character.
+
+The standard 64x64 skin is necessarily simplified by Minecraft's small UV faces. The Figura version gets its own 128x128 atlas to retain more of the source detail.
+
+## Install
+
+For Figura, copy the contents of `figura/` into `avatars/Ink-Warden/`:
 - `avatar.json`
 - `model/model.bbmodel`
+- `model/Ink-Warden-Figura-128.png`
 - `script/script.lua`
 
-The Figura model uses its own **128x128** texture, `figura/model/Ink-Warden-Figura-128.png`, sampled from the uploaded reference's head, coat front, dripping coat back, sleeves and trouser/boot views. The same image is embedded in the Blockbench model.
-
-The model has 23 cubes across six main player-part groups, with an enlarged rectangular head, flat cap, side hair locks, open coat front, long flared coat tails, back ink spill, raised lapels, larger gloves and chunky boots.
-
-Open the model in Blockbench and verify pivots, face orientation and the full front/back/side appearance. Then test the avatar in Minecraft with Figura. This repository build has not yet been runtime-tested.
+Open the model in Blockbench and verify UV/pivot presentation, then test it in Minecraft with Figura. The files are structurally checked but have not been runtime-tested.
