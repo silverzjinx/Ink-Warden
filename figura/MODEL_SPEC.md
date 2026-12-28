@@ -24,7 +24,7 @@ Use the user's uploaded four-view concept sheet as the source of truth. The mode
 
 ## Current files
 
-- `model.bbmodel`: first reference-led Blockbench Generic Model; 12 cubes in six groups, with an embedded 64x64 texture.
+- `model.bbmodel`: first reference-led Blockbench Generic Model; 12 cubes in six groups, with an embedded 64x64 texture. The six group names Head, Body, RightArm, LeftArm, RightLeg, and LeftLeg begin with Figura ParentType keywords, so they inherit vanilla player-part motion.
 - `avatar.json`: Figura avatar metadata.
 - `script.lua`: conservative starter script that hides vanilla player layers; animation is intentionally deferred until the model is checked.
 - `../skin/Ink-Warden.png`: the matching 64x64 Minecraft skin.
