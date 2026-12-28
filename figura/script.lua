@@ -1,26 +1,27 @@
--- Ink Warden - Figura starter script
--- The model is stored as figura/model.bbmodel in this repository.
--- When the "figura" folder is copied into your Figura avatars folder,
--- Figura loads its model as models.model and its root group as InkWarden.
+-- Ink Warden Figura avatar
+-- Model root: models.model.InkWarden
+-- Keep vanilla player layers hidden; attach the custom groups to vanilla pose anchors.
 
--- Hide the vanilla player layers so the custom avatar is visible.
 pcall(function() vanilla_model.PLAYER:setVisible(false) end)
 pcall(function() vanilla_model.ARMOR:setVisible(false) end)
 pcall(function() vanilla_model.CAPE:setVisible(false) end)
 pcall(function() vanilla_model.ELYTRA:setVisible(false) end)
 
-local root
-pcall(function() root = models.model.InkWarden end)
+local root = models.model.InkWarden
 
--- Clipboard is reserved as a future optional accessory.
-if root then
-   pcall(function()
-      if root.Clipboard then root.Clipboard:setVisible(false) end
-   end)
+local function attach(groupName, parentType)
+   local part = root and root[groupName]
+   if part then
+      pcall(function() part:setParentType(parentType) end)
+   end
 end
 
--- Head, Body, RightArm, LeftArm, RightLeg and LeftLeg use Figura's
--- standard model-part naming so head tracking and player movement can
--- be handled by Figura's parent-type system.
--- Custom facial expressions, ink particles and accessory toggles will
--- be added after the base model has been checked in-game.
+attach("Head", "Head")
+attach("Body", "Body")
+attach("RightArm", "RightArm")
+attach("LeftArm", "LeftArm")
+attach("RightLeg", "RightLeg")
+attach("LeftLeg", "LeftLeg")
+
+-- No decorative motion is applied yet: first verify the proportions,
+-- UVs and parent attachments in Blockbench and in-game.
