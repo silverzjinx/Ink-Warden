@@ -1,43 +1,34 @@
-# Ink Warden Figura — reference-led first build
+# Ink Warden Figura — refined reference model
 
-## Visual target
+## Visual source
 
-Use the user's uploaded four-view concept sheet as the source of truth. The model should be a vintage ink-cartoon laboratory worker / containment guard, not a generic scientist.
+Use the user's original uploaded concept sheet as the source of truth. Preserve the near-monochrome cream-and-ink design:
+- Broad black head and cap with the asymmetrical cream face marking.
+- Cream coat front panels around an exposed black shirt, chest badge, and long flared tails.
+- Cream upper sleeves, strong black forearm bands, dark forearms, oversized cream gloves.
+- Near-black trousers and chunky cream-trimmed boots.
+- Cream back coat with the bold black ink spill and several vertical drips.
 
-- Oversized ink-black head; warm-cream cartoon face; dark eyes; broad toothy grin.
-- Flat cream cap with a dark emblem/mark.
-- Long open cream coat, two distinct hanging front panels, near-black shirt exposed in the center.
-- Small dark-edged chest badge on the viewer-right front coat panel.
-- Cream upper sleeves, dark cuff band, black forearms, oversized cream gloves.
-- Almost-black trousers and chunky boots with cream cuffs/trim.
-- Cream back of coat with a prominent black ink blot and irregular long drips.
+## Refinements now in the repository
 
-## Palette
+The Blockbench Generic Model contains 23 cubes in six main groups:
+- Larger head and cap shell (head bounds approximately 10.3 × 10.3 × 10.3 model units).
+- Separate black side hair locks extending lower around the cheeks.
+- Broader outer coat shell.
+- Two widened, longer front coat tails and a longer back hem.
+- Separate raised coat lapels.
+- Oversized glove cubes.
+- Chunkier boot cubes.
 
-- `#131013` ink black
-- `#252024` deep charcoal
-- `#342E31` secondary charcoal
-- `#E8DCC6` warm cream
-- `#F9F0DC` highlight cream
-- `#BEB19E` shadow
-- `#91744B` tiny badge accent
+The model embeds the same 64×64 texture stored at `../skin/Ink-Warden.png`.
 
-## Current files
+## Install structure
 
-- `model.bbmodel`: first reference-led Blockbench Generic Model; 12 cubes in six groups, with an embedded 64x64 texture. The six group names Head, Body, RightArm, LeftArm, RightLeg, and LeftLeg begin with Figura ParentType keywords, so they inherit vanilla player-part motion.
-- `avatar.json`: Figura avatar metadata.
-- `script.lua`: conservative starter script that hides vanilla player layers; animation is intentionally deferred until the model is checked.
-- `../skin/Ink-Warden.png`: the matching 64x64 Minecraft skin.
+Copy the contents of `figura/` into `avatars/Ink-Warden/`:
+- `avatar.json`
+- `model/model.bbmodel`
+- `script/script.lua`
 
-## Validation status
+## Validation
 
-The PNG dimensions, PNG structure, model JSON, embedded texture, cube count, and group names have been checked programmatically. The model has **not** yet been opened in Blockbench or tested in Minecraft with Figura. Check UV orientation and pivots before calling it install-ready.
-
-## Next upgrades
-
-After the base model is visually confirmed:
-1. Add head look tracking.
-2. Add separate open/closed eye meshes and expressive blinking.
-3. Add subtle rubber-hose idle motion.
-4. Add optional clipboard accessory.
-5. Add restrained cosmetic ink movement.
+The model JSON, 23 cube definitions, six main group names, UV coordinate arrays, and embedded-texture match have been checked programmatically. It has **not** yet been opened and visually checked in Blockbench or tested in Minecraft with Figura. Please verify pivots, visible face orientation, and limb attachment in-game before treating it as final.
