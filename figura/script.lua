@@ -1,6 +1,5 @@
 -- Ink Warden Figura avatar
--- Model root: models.model.InkWarden
--- Keep vanilla player layers hidden; attach the custom groups to vanilla pose anchors.
+-- Place this script in script/script.lua alongside model/model.bbmodel.
 
 pcall(function() vanilla_model.PLAYER:setVisible(false) end)
 pcall(function() vanilla_model.ARMOR:setVisible(false) end)
@@ -9,8 +8,8 @@ pcall(function() vanilla_model.ELYTRA:setVisible(false) end)
 
 local root = models.model.InkWarden
 
-local function attach(groupName, parentType)
-   local part = root and root[groupName]
+local function attach(name, parentType)
+   local part = root and root[name]
    if part then
       pcall(function() part:setParentType(parentType) end)
    end
@@ -22,6 +21,3 @@ attach("RightArm", "RightArm")
 attach("LeftArm", "LeftArm")
 attach("RightLeg", "RightLeg")
 attach("LeftLeg", "LeftLeg")
-
--- No decorative motion is applied yet: first verify the proportions,
--- UVs and parent attachments in Blockbench and in-game.
