@@ -4,7 +4,7 @@
     "model_format": "free",
     "box_uv": false
   },
-  "name": "InkWarden",
+  "name": "InkWarden - enlarged head, long coat, gloves and boots",
   "parent": "",
   "ambientocclusion": true,
   "front_gui_light": true,
@@ -29,14 +29,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4,
+        -5.15,
         24,
-        -4
+        -5.15
       ],
       "to": [
-        4,
-        32,
-        4
+        5.15,
+        34.3,
+        5.15
       ],
       "autouv": 0,
       "color": 0,
@@ -112,14 +112,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.25,
+        -5.42,
         23.75,
-        -4.25
+        -5.42
       ],
       "to": [
-        4.25,
-        32.25,
-        4.25
+        5.42,
+        34.55,
+        5.42
       ],
       "autouv": 0,
       "color": 0,
@@ -278,14 +278,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.25,
+        -4.6,
         11.75,
-        -2.25
+        -2.5
       ],
       "to": [
-        4.25,
-        24.25,
-        2.25
+        4.6,
+        24.35,
+        2.5
       ],
       "autouv": 0,
       "color": 0,
@@ -1017,13 +1017,13 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.15,
-        7,
-        -2.45
+        -4.6,
+        5.5,
+        -2.7
       ],
       "to": [
-        -2,
-        19,
+        -1.75,
+        19.5,
         -2.25
       ],
       "autouv": 0,
@@ -1100,13 +1100,13 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        2,
-        7,
-        -2.45
+        1.75,
+        5.5,
+        -2.7
       ],
       "to": [
-        4.15,
-        19,
+        4.6,
+        19.5,
         -2.25
       ],
       "autouv": 0,
@@ -1183,14 +1183,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4,
-        7,
-        2.05
+        -4.35,
+        5.5,
+        2
       ],
       "to": [
-        4,
-        19,
-        2.25
+        4.35,
+        19.5,
+        2.5
       ],
       "origin": [
         0,
@@ -1237,6 +1237,504 @@
       },
       "type": "cube",
       "uuid": "0547b36a-da77-432b-9a18-7e968763e221"
+    },
+    {
+      "name": "Hair_Lock_Left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        -5.48,
+        25.2,
+        -5.45
+      ],
+      "to": [
+        -4.85,
+        30.5,
+        -2.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -5.15,
+        28,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000101"
+    },
+    {
+      "name": "Hair_Lock_Right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        4.85,
+        25.8,
+        -5.45
+      ],
+      "to": [
+        5.48,
+        31,
+        -2.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.15,
+        28.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000102"
+    },
+    {
+      "name": "Oversized_Glove_Right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        -8.85,
+        11.35,
+        -2.8
+      ],
+      "to": [
+        -3.15,
+        16.1,
+        2.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -5,
+        14.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            29,
+            48,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            40,
+            29,
+            44,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            52,
+            29,
+            56,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            29,
+            52,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            44,
+            28,
+            48,
+            29
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            28,
+            52,
+            29
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000103"
+    },
+    {
+      "name": "Oversized_Glove_Left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        3.15,
+        11.35,
+        -2.8
+      ],
+      "to": [
+        8.85,
+        16.1,
+        2.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5,
+        14.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            36,
+            61,
+            40,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            61,
+            36,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            44,
+            61,
+            48,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            40,
+            61,
+            44,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            36,
+            60,
+            40,
+            61
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            40,
+            60,
+            44,
+            61
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000104"
+    },
+    {
+      "name": "Chunky_Boot_Right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        -4.75,
+        -0.55,
+        -2.75
+      ],
+      "to": [
+        0.75,
+        4.15,
+        2.75
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -2,
+        2,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            29,
+            8,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            29,
+            4,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            29,
+            16,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            29,
+            12,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            28,
+            8,
+            29
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            28,
+            12,
+            29
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000105"
+    },
+    {
+      "name": "Chunky_Boot_Left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        -0.75,
+        -0.55,
+        -2.75
+      ],
+      "to": [
+        4.75,
+        4.15,
+        2.75
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2,
+        2,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            20,
+            61,
+            24,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            61,
+            20,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            28,
+            61,
+            32,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            24,
+            61,
+            28,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            60,
+            24,
+            61
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            24,
+            60,
+            28,
+            61
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000106"
     }
   ],
   "outliner": [
@@ -1273,7 +1771,9 @@
           "autouv": 0,
           "children": [
             "0376014c-3142-4440-97bb-83e22aaf7644",
-            "f8bcc16e-bc40-429c-bd12-2260aab43cc5"
+            "f8bcc16e-bc40-429c-bd12-2260aab43cc5",
+            "a7b1c0de-10d0-4b00-9c00-000000000101",
+            "a7b1c0de-10d0-4b00-9c00-000000000102"
           ]
         },
         {
@@ -1316,7 +1816,8 @@
           "autouv": 0,
           "children": [
             "309c755c-c2ba-4325-8914-9aef0d179fc4",
-            "bd8d4a79-7e66-4c85-a0f0-2d4602f2d348"
+            "bd8d4a79-7e66-4c85-a0f0-2d4602f2d348",
+            "a7b1c0de-10d0-4b00-9c00-000000000103"
           ]
         },
         {
@@ -1336,7 +1837,8 @@
           "autouv": 0,
           "children": [
             "d78322e7-a7ab-4fe3-80e9-325df0b3309c",
-            "4143f17c-3cda-4931-b233-cf4502e3041c"
+            "4143f17c-3cda-4931-b233-cf4502e3041c",
+            "a7b1c0de-10d0-4b00-9c00-000000000104"
           ]
         },
         {
@@ -1356,7 +1858,8 @@
           "autouv": 0,
           "children": [
             "daf477a3-9a35-46c2-aa25-55d6efa31197",
-            "ef761387-c0ec-49e2-b284-b4964a010b2b"
+            "ef761387-c0ec-49e2-b284-b4964a010b2b",
+            "a7b1c0de-10d0-4b00-9c00-000000000105"
           ]
         },
         {
@@ -1376,7 +1879,8 @@
           "autouv": 0,
           "children": [
             "9c875fb2-6434-42e9-bb7a-1a7d898e2862",
-            "572226ab-53e5-4dff-80f4-b7b82ebe7e04"
+            "572226ab-53e5-4dff-80f4-b7b82ebe7e04",
+            "a7b1c0de-10d0-4b00-9c00-000000000106"
           ]
         }
       ]
