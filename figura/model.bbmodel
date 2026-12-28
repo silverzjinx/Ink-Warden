@@ -4,7 +4,7 @@
     "model_format": "free",
     "box_uv": false
   },
-  "name": "InkWarden - enlarged head, longer coat, oversized gloves and boots",
+  "name": "InkWarden - original turnaround recreation",
   "parent": "",
   "ambientocclusion": true,
   "front_gui_light": true,
@@ -29,14 +29,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -5.15,
+        -6.7,
         24,
-        -5.15
+        -5.2
       ],
       "to": [
-        5.15,
-        34.3,
-        5.15
+        6.7,
+        33.7,
+        5.2
       ],
       "autouv": 0,
       "color": 0,
@@ -112,14 +112,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -5.42,
+        -7,
         23.75,
-        -5.42
+        -5.5
       ],
       "to": [
-        5.42,
-        34.55,
-        5.42
+        7,
+        34,
+        5.5
       ],
       "autouv": 0,
       "color": 0,
@@ -278,14 +278,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.6,
+        -4.5,
         11.75,
-        -2.5
+        -2.55
       ],
       "to": [
-        4.6,
+        4.5,
         24.35,
-        2.5
+        2.55
       ],
       "autouv": 0,
       "color": 0,
@@ -1017,14 +1017,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.6,
-        5.5,
-        -2.7
+        -4.65,
+        4.5,
+        -2.8
       ],
       "to": [
-        -1.75,
+        -1.25,
         19.5,
-        -2.25
+        -2.45
       ],
       "autouv": 0,
       "color": 0,
@@ -1038,7 +1038,7 @@
           "uv": [
             20,
             36,
-            22,
+            23,
             48
           ],
           "texture": 0
@@ -1056,7 +1056,7 @@
           "uv": [
             20,
             36,
-            22,
+            23,
             48
           ],
           "texture": 0
@@ -1074,7 +1074,7 @@
           "uv": [
             20,
             32,
-            22,
+            23,
             36
           ],
           "texture": 0
@@ -1083,7 +1083,7 @@
           "uv": [
             20,
             44,
-            22,
+            23,
             48
           ],
           "texture": 0
@@ -1100,14 +1100,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        1.75,
-        5.5,
-        -2.7
+        1.25,
+        4.5,
+        -2.8
       ],
       "to": [
-        4.6,
+        4.65,
         19.5,
-        -2.25
+        -2.45
       ],
       "autouv": 0,
       "color": 0,
@@ -1119,7 +1119,7 @@
       "faces": {
         "north": {
           "uv": [
-            26,
+            25,
             36,
             28,
             48
@@ -1137,7 +1137,7 @@
         },
         "south": {
           "uv": [
-            26,
+            25,
             36,
             28,
             48
@@ -1155,7 +1155,7 @@
         },
         "up": {
           "uv": [
-            26,
+            25,
             32,
             28,
             36
@@ -1164,7 +1164,7 @@
         },
         "down": {
           "uv": [
-            26,
+            25,
             44,
             28,
             48
@@ -1183,12 +1183,12 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.35,
-        5.5,
+        -4.4,
+        4.5,
         2
       ],
       "to": [
-        4.35,
+        4.4,
         19.5,
         2.5
       ],
@@ -1246,14 +1246,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -5.48,
-        25.2,
-        -5.45
+        -7.15,
+        25.1,
+        -5.65
       ],
       "to": [
-        -4.85,
-        30.5,
-        -2.7
+        -6.35,
+        30.9,
+        -2.8
       ],
       "autouv": 0,
       "color": 0,
@@ -1329,14 +1329,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        4.85,
-        25.8,
-        -5.45
+        6.35,
+        25.5,
+        -5.65
       ],
       "to": [
-        5.48,
-        31,
-        -2.7
+        7.15,
+        31.1,
+        -2.8
       ],
       "autouv": 0,
       "color": 0,
@@ -1412,14 +1412,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -8.85,
-        11.35,
-        -2.8
+        -8.9,
+        10.8,
+        -2.85
       ],
       "to": [
-        -3.15,
-        16.1,
-        2.8
+        -3.1,
+        16.3,
+        2.85
       ],
       "autouv": 0,
       "color": 0,
@@ -1495,14 +1495,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        3.15,
-        11.35,
-        -2.8
+        3.1,
+        10.8,
+        -2.85
       ],
       "to": [
-        8.85,
-        16.1,
-        2.8
+        8.9,
+        16.3,
+        2.85
       ],
       "autouv": 0,
       "color": 0,
@@ -1578,14 +1578,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -4.75,
-        -0.55,
-        -2.75
+        -4.8,
+        -0.6,
+        -2.8
       ],
       "to": [
-        0.75,
-        4.15,
-        2.75
+        0.8,
+        4.3,
+        2.8
       ],
       "autouv": 0,
       "color": 0,
@@ -1661,14 +1661,14 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -0.75,
-        -0.55,
-        -2.75
+        -0.8,
+        -0.6,
+        -2.8
       ],
       "to": [
-        4.75,
-        4.15,
-        2.75
+        4.8,
+        4.3,
+        2.8
       ],
       "autouv": 0,
       "color": 0,
@@ -1744,13 +1744,13 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        -3.25,
-        20.4,
-        -2.72
+        -3.45,
+        20.2,
+        -2.8
       ],
       "to": [
-        -2,
-        23.8,
+        -1.85,
+        24,
         -2.35
       ],
       "autouv": 0,
@@ -1827,13 +1827,13 @@
       "render_order": "default",
       "allow_mirror_modeling": true,
       "from": [
-        2,
-        20.4,
-        -2.72
+        1.85,
+        20.2,
+        -2.8
       ],
       "to": [
-        3.25,
-        23.8,
+        3.45,
+        24,
         -2.35
       ],
       "autouv": 0,
@@ -2079,10 +2079,10 @@
       "internal": true,
       "saved": true,
       "uuid": "8f4ca0dc-f637-4a79-8ecb-fb26f1eb46cf",
-      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEEUlEQVR4nO1bTWgTQRR+W5aClEIwYCqa4MGSgB5SNErTQ+ul7cGCoNCKFARPHsSCR/Eg0lMPRjwLQhEb8CDkknppCzYiEZrjxlQoidIfSE0bQqGXeJBZdrfZebt5O9lNk+/SzM7Om5m3M2/e+95UAgTB86E6r752VOO236+UJawPHo6rRW7/Y7dmuO0zPzLc/uUmxtRSVMq73HplM0+S73kFMESikxC5HFYnrOTSjsjtcURKi6Bs5uHFo2FHZbbNCtB+8QdPnJPbVitABDy/Agp5Rah8zytgMBwRKl+KX49zz9nPn95wBdy595Q0AEy+zx/g1mPHJAYZO0cPKn+59dRzGFvig2FaewzSWZ+fuwK0YJY4Ep0EJZeGSHSS1DkAQN+ZPm59abvI9eQwTxVDj5VBAOiPIStOiBWZXoClY1DJpcHnD6hfXPu73WFJAWyf7ZQ21Gc7pQ1IJRNCBtVKWDoGp6bnBA/DPcgAeEibSiYgFh+FSnkXfP6A+ncgOGTaBpPpFZywsFfCV3VWdXt3W1ePxfd2TpVGwOTvbWV18o22yC7/0PGxQFcBbg/AbaCxAIaF+cdqwOLzB1SOrvTnt+694IWLAACwurKk+u9W3NhYfJQyPOjtD/E5wYPqIakDI1hsYPQEeTGDWcRXyCvkYAeDsHC4XY7BjrcBnidEOp4REu2Ge14B1LB6v1Lm1stGV7fTIJ+GkJYCmcq6ijZSv35+JbXv7Q9x62WMdcVhroDvqx8BAODm2P2mpWczazA1PafScIW8YquMwRYp2gipZELnCvM4AoD/TJLWFbazAo3vWymPTMyS0vNddNHF6cYJA3FcLdazmTWYefgcAPDMzPryYl1rBK1AawSp8T4GlA9wukPGGBs7Pq4W66zO+L5ZksWpazA8OB4OMxJDe7uLTd7MaWo00VZMHkBgMNTbH5IKuS919ttIZ3sFpgrA9r4VDEbHyTJazgdkM2uOd/L62e36h7cv4cb4tO22LecDRLiOr959g53ShqlyGxlBdgdBOB+wvrwofG+mkgkYCA41lU0WTa7K1HPYypYZmZiV9raydd5+Zlb/2vBdqB3V1LI2Jd8M0HBYNO9uBey6jZJLn/jiA8Eh3ZHI3rNaxiBR79gsvZ/XhcNMoecuxXS2hB2D2nfMwmFmE4wTEREOy07vMbNlzp7H4oGGz7VgtsI4IaOy7JYbwXGLT71f4HT+H0PHZ4a6CnB7AG7DdD8xXgCzotT7BasrS5TmZJCjQer9Arf9kI7fAh2vANezw6LjfQymChDBCzSC29dwyV6V0fOzi8NDZy9p2YVE5QOoX5BKeFBjGQn731wM1K3C8g/Ngpo+d52tpabnqXwBmQ+gfgEn8//N8AXk+wFUaCfSzASoN1z+AWfRJ3wgXWxyAAAAAElFTkSuQmCC",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADQklEQVR4nO2aQWsTQRTH34YcIh50Ww/WXlI2OYQKwVARoQehCBoUxIt4EDz2In4Hv4F48e5BvIigxIIIHgptNUQKSg6bYC7aHtIkPYjtSU8bdrebebv5z+zsuvmdMkxm9u3bN/PevDcGMZhn5v6K+o+Oj4Xj/xz9NrhnCOcfdoTPX712Xzi+uftF+Pz8FDLFymjQF/Z3e11o/hw0OmYqtTpVanWpc6ZGAbfuPhr/XlpekzZv4peAw7vXz8a/ZSogNRbg5sf3j9LmSrwFdGxb6fyptACZGJyfR7GKlrDfvbaDODt3TtjPuUmOWJbAJF9tFS3WxEtl8dzoEgmtgHarQUQk3Q/fvvdY2D88HAgjOdSCp9oDHGX8D4RWgPPl262GdCvQSY77mkH9YS0gDZaSI+IFbbca4y/vtgTRuDS8PFFELzDtS3GuUCcndthSsezZVX/u//L0c+d71fmD/e62Z37/uSBq/iHzkeBMAboF0I2xUr0MRVKjw5GnfTA8IKKTG58TDs+b84H/n8Re7zMiHhXMkjgn6H+BpIEedjiUHYbQZGVcZH4PyHxGKPEKuH5nXen8iVfA4vkL0PhOT2xBeX+oGxVUQN3kP7x5Dk3wcP2JJFH0kC+VmaSbZr59fQ+NL5glYb9SN2gVLfgo3NzZoouXbtJo0KfRoB+5zWGcKpyGQmH/HsCFtlFDYXcOomPb5LbYMO3VGw+EoTBUuw/Cf173w/l1TmDZZD4SnClAtwC6iXW9BcHdAUJh8wEqHx4Gx1VNKraoTq9nfgkkRgFIBQpB+xLgUJ0P0L4J+gMnd+mNCL8QxRVKEmUBlVrdU4Nstxrq8wGq3RDHpANLXMVVg4vd48b58g7cHSEONg5QvclwcPkIc6FKw73dqdscedVJRw73pcegYMj9Ms2drchtDuXX5Djevnoq7F+5chWan1sC0t0ger9Adv2fIzGRoC5mCtAtgG7g9YTeL9j89BIVAQIOhdH7Barr/xyZXwKZV4D206DuUBzeBP2BT1TQ6jSKdgvQXV6HLUB2bTFuYAVsbryAFIDeL0DL57AC0IQKmvAwF6qeI/XS8lqktnY3iNb/3S/Tse3Ibe17gF+gqPV/9IbLP5olr92OB6/QAAAAAElFTkSuQmCC",
       "layers": [
         {
-          "name": "Ink Warden reference texture",
+          "name": "Ink Warden — original turnaround skin",
           "offset": [
             0,
             0
@@ -2096,7 +2096,7 @@
           "blend_mode": "default",
           "width": 64,
           "height": 64,
-          "data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEEUlEQVR4nO1bTWgTQRR+W5aClEIwYCqa4MGSgB5SNErTQ+ul7cGCoNCKFARPHsSCR/Eg0lMPRjwLQhEb8CDkknppCzYiEZrjxlQoidIfSE0bQqGXeJBZdrfZebt5O9lNk+/SzM7Om5m3M2/e+95UAgTB86E6r752VOO236+UJawPHo6rRW7/Y7dmuO0zPzLc/uUmxtRSVMq73HplM0+S73kFMESikxC5HFYnrOTSjsjtcURKi6Bs5uHFo2FHZbbNCtB+8QdPnJPbVitABDy/Agp5Rah8zytgMBwRKl+KX49zz9nPn95wBdy595Q0AEy+zx/g1mPHJAYZO0cPKn+59dRzGFvig2FaewzSWZ+fuwK0YJY4Ep0EJZeGSHSS1DkAQN+ZPm59abvI9eQwTxVDj5VBAOiPIStOiBWZXoClY1DJpcHnD6hfXPu73WFJAWyf7ZQ21Gc7pQ1IJRNCBtVKWDoGp6bnBA/DPcgAeEibSiYgFh+FSnkXfP6A+ncgOGTaBpPpFZywsFfCV3VWdXt3W1ePxfd2TpVGwOTvbWV18o22yC7/0PGxQFcBbg/AbaCxAIaF+cdqwOLzB1SOrvTnt+694IWLAACwurKk+u9W3NhYfJQyPOjtD/E5wYPqIakDI1hsYPQEeTGDWcRXyCvkYAeDsHC4XY7BjrcBnidEOp4REu2Ge14B1LB6v1Lm1stGV7fTIJ+GkJYCmcq6ijZSv35+JbXv7Q9x62WMdcVhroDvqx8BAODm2P2mpWczazA1PafScIW8YquMwRYp2gipZELnCvM4AoD/TJLWFbazAo3vWymPTMyS0vNddNHF6cYJA3FcLdazmTWYefgcAPDMzPryYl1rBK1AawSp8T4GlA9wukPGGBs7Pq4W66zO+L5ZksWpazA8OB4OMxJDe7uLTd7MaWo00VZMHkBgMNTbH5IKuS919ttIZ3sFpgrA9r4VDEbHyTJazgdkM2uOd/L62e36h7cv4cb4tO22LecDRLiOr959g53ShqlyGxlBdgdBOB+wvrwofG+mkgkYCA41lU0WTa7K1HPYypYZmZiV9raydd5+Zlb/2vBdqB3V1LI2Jd8M0HBYNO9uBey6jZJLn/jiA8Eh3ZHI3rNaxiBR79gsvZ/XhcNMoecuxXS2hB2D2nfMwmFmE4wTEREOy07vMbNlzp7H4oGGz7VgtsI4IaOy7JYbwXGLT71f4HT+H0PHZ4a6CnB7AG7DdD8xXgCzotT7BasrS5TmZJCjQer9Arf9kI7fAh2vANezw6LjfQymChDBCzSC29dwyV6V0fOzi8NDZy9p2YVE5QOoX5BKeFBjGQn731wM1K3C8g/Ngpo+d52tpabnqXwBmQ+gfgEn8//N8AXk+wFUaCfSzASoN1z+AWfRJ3wgXWxyAAAAAElFTkSuQmCC"
+          "data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADQklEQVR4nO2aQWsTQRTH34YcIh50Ww/WXlI2OYQKwVARoQehCBoUxIt4EDz2In4Hv4F48e5BvIigxIIIHgptNUQKSg6bYC7aHtIkPYjtSU8bdrebebv5z+zsuvmdMkxm9u3bN/PevDcGMZhn5v6K+o+Oj4Xj/xz9NrhnCOcfdoTPX712Xzi+uftF+Pz8FDLFymjQF/Z3e11o/hw0OmYqtTpVanWpc6ZGAbfuPhr/XlpekzZv4peAw7vXz8a/ZSogNRbg5sf3j9LmSrwFdGxb6fyptACZGJyfR7GKlrDfvbaDODt3TtjPuUmOWJbAJF9tFS3WxEtl8dzoEgmtgHarQUQk3Q/fvvdY2D88HAgjOdSCp9oDHGX8D4RWgPPl262GdCvQSY77mkH9YS0gDZaSI+IFbbca4y/vtgTRuDS8PFFELzDtS3GuUCcndthSsezZVX/u//L0c+d71fmD/e62Z37/uSBq/iHzkeBMAboF0I2xUr0MRVKjw5GnfTA8IKKTG58TDs+b84H/n8Re7zMiHhXMkjgn6H+BpIEedjiUHYbQZGVcZH4PyHxGKPEKuH5nXen8iVfA4vkL0PhOT2xBeX+oGxVUQN3kP7x5Dk3wcP2JJFH0kC+VmaSbZr59fQ+NL5glYb9SN2gVLfgo3NzZoouXbtJo0KfRoB+5zWGcKpyGQmH/HsCFtlFDYXcOomPb5LbYMO3VGw+EoTBUuw/Cf173w/l1TmDZZD4SnClAtwC6iXW9BcHdAUJh8wEqHx4Gx1VNKraoTq9nfgkkRgFIBQpB+xLgUJ0P0L4J+gMnd+mNCL8QxRVKEmUBlVrdU4Nstxrq8wGq3RDHpANLXMVVg4vd48b58g7cHSEONg5QvclwcPkIc6FKw73dqdscedVJRw73pcegYMj9Ms2drchtDuXX5Djevnoq7F+5chWan1sC0t0ger9Adv2fIzGRoC5mCtAtgG7g9YTeL9j89BIVAQIOhdH7Barr/xyZXwKZV4D206DuUBzeBP2BT1TQ6jSKdgvQXV6HLUB2bTFuYAVsbryAFIDeL0DL57AC0IQKmvAwF6qeI/XS8lqktnY3iNb/3S/Tse3Ibe17gF+gqPV/9IbLP5olr92OB6/QAAAAAElFTkSuQmCC"
         }
       ]
     }
