@@ -1,16 +1,16 @@
-# Ink Warden — reference-based build
+# Ink Warden
 
-The uploaded original concept sheet is the source of truth.
+A reference-led Minecraft skin and Figura avatar based on the original cream-and-black ink-cartoon scientist concept.
 
 ## Minecraft skin
-- `skin/Ink-Warden.png` is a Java 64×64 PNG with the original asymmetrical cream face markings, flat marked cap, open cream coat, black undershirt, cream upper sleeves, black forearms, pale gloves, black trousers, boot trim and back ink drips.
+- `skin/Ink-Warden.png` — Java 64x64 PNG.
 
-## Figura folder
-Copy the contents of `figura/` into a folder named `Ink-Warden` inside Figura's `avatars` directory:
+## Figura
+Copy the contents of `figura/` into `avatars/Ink-Warden/`:
 - `avatar.json`
 - `model/model.bbmodel`
 - `script/script.lua`
 
-The Blockbench model contains 15 cubes in six main player-part groups, plus long coat tails and a back hem. It embeds the exact same PNG texture as the Minecraft skin.
+The Blockbench model now has 23 cubes across six player-part groups. Compared with the earlier placeholder, it has a larger head/cap silhouette, longer flared coat tails, raised lapels, oversized gloves, larger boots, and side hair locks. It embeds the same skin texture.
 
-The model is a first build. Open it in Blockbench and verify UV alignment and pivots, then test it in Minecraft with Figura before treating it as finished.
+Open `figura/model/model.bbmodel` in Blockbench to inspect the model. It still needs visual UV/pivot checking and an in-game Figura test before being treated as finished.
