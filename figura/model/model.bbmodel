@@ -4,7 +4,7 @@
     "model_format": "free",
     "box_uv": false
   },
-  "name": "InkWarden - enlarged head, long coat, gloves and boots",
+  "name": "InkWarden - enlarged head, longer coat, oversized gloves and boots",
   "parent": "",
   "ambientocclusion": true,
   "front_gui_light": true,
@@ -1735,6 +1735,172 @@
       },
       "type": "cube",
       "uuid": "a7b1c0de-10d0-4b00-9c00-000000000106"
+    },
+    {
+      "name": "Coat_Lapel_Left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        -3.25,
+        20.4,
+        -2.72
+      ],
+      "to": [
+        -2,
+        23.8,
+        -2.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -2.6,
+        22,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            21,
+            37,
+            23,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            36,
+            20,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            21,
+            37,
+            23,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            28,
+            36,
+            32,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            21,
+            36,
+            23,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            21,
+            39,
+            23,
+            40
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000201"
+    },
+    {
+      "name": "Coat_Lapel_Right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "render_order": "default",
+      "allow_mirror_modeling": true,
+      "from": [
+        2,
+        20.4,
+        -2.72
+      ],
+      "to": [
+        3.25,
+        23.8,
+        -2.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.6,
+        22,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            25,
+            37,
+            27,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            28,
+            36,
+            32,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            25,
+            37,
+            27,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            16,
+            36,
+            20,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            25,
+            36,
+            27,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            25,
+            39,
+            27,
+            40
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7b1c0de-10d0-4b00-9c00-000000000202"
     }
   ],
   "outliner": [
@@ -1796,7 +1962,9 @@
             "3e9671cf-27a3-4323-89fa-b19adfb6e49e",
             "e03b446e-8102-4016-b48e-c0f581c207b5",
             "9293b47e-fac7-4070-ba53-d450a1d1ff63",
-            "0547b36a-da77-432b-9a18-7e968763e221"
+            "0547b36a-da77-432b-9a18-7e968763e221",
+            "a7b1c0de-10d0-4b00-9c00-000000000201",
+            "a7b1c0de-10d0-4b00-9c00-000000000202"
           ]
         },
         {
