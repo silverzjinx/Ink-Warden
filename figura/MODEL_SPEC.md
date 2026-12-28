@@ -1,56 +1,43 @@
-# Ink Warden Figura model — reference-led build
+# Ink Warden Figura — reference-led first build
 
-## Source of truth
+## Visual target
 
-Use the user's uploaded concept sheet. It shows front, left, back, and right views plus a head close-up. Match those shapes and color placements. Do not redesign the character as a generic scientist.
+Use the user's uploaded four-view concept sheet as the source of truth. The model should be a vintage ink-cartoon laboratory worker / containment guard, not a generic scientist.
 
-## Required silhouette
-
-- Head is oversized relative to the body and almost fully ink-black.
-- Cream cartoon face inset into the head; bold black eyes and wide toothy grin.
-- Flat cream laboratory cap with a dark mark.
-- Long open cream lab coat with two distinct front hanging panels around a near-black shirt.
-- Small rectangular, dark-edged ID badge on the wearer's left chest.
-- Cream upper sleeves, dark band at elbow/forearm transition, black lower arms, oversized cream gloves.
-- Near-black trousers and chunky boots with cream cuffs / trim.
-- Back of the coat is cream with a large black ink spill emerging at the upper back and trailing down in irregular drips.
+- Oversized ink-black head; warm-cream cartoon face; dark eyes; broad toothy grin.
+- Flat cream cap with a dark emblem/mark.
+- Long open cream coat, two distinct hanging front panels, near-black shirt exposed in the center.
+- Small dark-edged chest badge on the viewer-right front coat panel.
+- Cream upper sleeves, dark cuff band, black forearms, oversized cream gloves.
+- Almost-black trousers and chunky boots with cream cuffs/trim.
+- Cream back of coat with a prominent black ink blot and irregular long drips.
 
 ## Palette
 
-- `#141114` ink black
-- `#272226` deep charcoal
-- `#353035` secondary charcoal
-- `#E7DBC3` warm cream
-- `#F7EDD8` highlight cream
-- `#BEB19E` warm shadow
-- `#997B4E` tiny badge accent only
+- `#131013` ink black
+- `#252024` deep charcoal
+- `#342E31` secondary charcoal
+- `#E8DCC6` warm cream
+- `#F9F0DC` highlight cream
+- `#BEB19E` shadow
+- `#91744B` tiny badge accent
 
-Keep the palette monochrome and warm. No saturated color and no realistic skin-tone face.
+## Current files
 
-## Repository files and current state
+- `model.bbmodel`: first reference-led Blockbench Generic Model; 12 cubes in six groups, with an embedded 64x64 texture.
+- `avatar.json`: Figura avatar metadata.
+- `script.lua`: conservative starter script that hides vanilla player layers; animation is intentionally deferred until the model is checked.
+- `../skin/Ink-Warden.png`: the matching 64x64 Minecraft skin.
 
-- `model.bbmodel`: a first structural pass with six main groups and embedded texture. It has not been rendered or verified in Blockbench and is not a finished recreation.
-- `script.lua`: conservative starter script only. It should not be expanded with animation until the model hierarchy has been confirmed.
-- `avatar.json`: Figura metadata.
-- `../skin/Ink-Warden.png`: early skin placeholder. It must be replaced with a reference-faithful 64x64 Minecraft skin.
+## Validation status
 
-## Model construction requirements
+The PNG dimensions, PNG structure, model JSON, embedded texture, cube count, and group names have been checked programmatically. The model has **not** yet been opened in Blockbench or tested in Minecraft with Figura. Check UV orientation and pivots before calling it install-ready.
 
-1. Preserve an oversized head; use separate geometry / UV areas for the cream face, black head silhouette, and cap.
-2. Make the coat visibly open: two hanging cream front panels, dark shirt exposed between them, and coat sides with enough depth to read from side views.
-3. The back coat must be cream and carry a large black spill with multiple drips; do not use a plain black back.
-4. Separate cream upper sleeves from black forearms with a strong dark cuff band.
-5. Make the gloves and boots visually chunky, matching the large proportions of the supplied render.
-6. Use pivots at neck, shoulders, hips, and ankles.
-7. Use separate head parts for open eyes / closed eyes only if both expressions are actually textured and aligned.
+## Next upgrades
 
-## Verification gate
-
-Before calling this ready:
-- Open `model.bbmodel` in Blockbench.
-- Compare front / left / back / right against the uploaded reference.
-- Inspect texture orientation and UV mapping.
-- Test in Minecraft with Figura, including first-person visibility and held items.
-- Only then add rubber-hose idle motion, head tracking refinements, blinking, cosmetic ink movement, and optional clipboard toggle.
-
-This is a work-in-progress specification, not a claim that the current model is install-ready.
+After the base model is visually confirmed:
+1. Add head look tracking.
+2. Add separate open/closed eye meshes and expressive blinking.
+3. Add subtle rubber-hose idle motion.
+4. Add optional clipboard accessory.
+5. Add restrained cosmetic ink movement.
